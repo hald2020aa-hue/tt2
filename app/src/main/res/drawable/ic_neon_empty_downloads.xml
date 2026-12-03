@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- back glass card -->
+    <path android:fillColor="#22873BFF" android:strokeColor="#55873BFF" android:strokeWidth="1.5"
+        android:pathData="M48,58 L142,46 Q152,45 154,55 L160,112 Q161,122 151,123 L57,135 Q47,136 46,126 Z" />
+    <!-- middle glass card -->
+    <path android:fillColor="#33D946EF" android:strokeColor="#66D946EF" android:strokeWidth="1.5"
+        android:pathData="M44,66 L150,60 Q160,59 160,69 L162,120 Q162,130 152,130 L48,134 Q38,134 38,124 Z" />
+    <!-- front card with gradient -->
+    <path android:strokeColor="#FF315B" android:strokeWidth="2.5"
+        android:pathData="M54,72 L146,72 Q156,72 156,82 L156,124 Q156,134 146,134 L54,134 Q44,134 44,124 L44,82 Q44,72 54,72 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="44" android:startY="72" android:endX="156" android:endY="134" android:type="linear">
+                <item android:color="#99FF315B" android:offset="0" />
+                <item android:color="#99873BFF" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- mountains -->
+    <path android:fillColor="#66FFFFFF" android:pathData="M48,132 L78,104 L96,120 L116,98 L152,132 Z" />
+    <!-- sun -->
+    <path android:fillColor="#CCD946EF" android:pathData="M132,84 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+    <!-- play triangle -->
+    <path android:fillColor="#FFFFFF" android:pathData="M88,92 L88,118 L110,105 Z" />
+    <!-- download badge -->
+    <path android:fillColor="#CC130B20" android:strokeColor="#FF315B" android:strokeWidth="3"
+        android:pathData="M148,132 m-20,0 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M148,122 L148,138 M141,132 L148,139 L155,132 M140,146 L156,146" />
+    <!-- floor glow -->
+    <path android:fillColor="#44FF315B" android:pathData="M60,170 Q100,160 140,170 Q100,180 60,170 Z" />
+</vector>

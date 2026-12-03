@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Neon Glassmorphism palette: single source of truth for the redesigned look -->
+<resources>
+    <color name="neon_red">#FF315B</color>
+    <color name="neon_purple">#873BFF</color>
+    <color name="neon_magenta">#D946EF</color>
+    <color name="neon_black">#07050D</color>
+    <color name="neon_dark_purple">#130B20</color>
+    <color name="neon_text_primary">#FFFFFF</color>
+    <color name="neon_text_secondary">#C7B9D9</color>
+    <color name="neon_surface_low">#130B20</color>
+    <color name="neon_surface">#1A1030</color>
+    <color name="neon_surface_high">#221440</color>
+    <color name="neon_surface_highest">#2B1A4F</color>
+    <color name="neon_outline">#6B4F8F</color>
+    <color name="neon_glass_fill">#2214102A</color>
+    <color name="neon_glass_fill_strong">#661A1030</color>
+    <color name="neon_glow_red">#55FF315B</color>
+    <color name="neon_glow_purple">#55873BFF</color>
+    <color name="neon_error">#FF6B81</color>
+</resources>

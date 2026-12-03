@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- glass card: red->purple gradient border (outer) + translucent dark fill (inner) -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:type="linear" android:angle="0"
+                android:startColor="#99FF315B" android:endColor="#99873BFF" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+    <item android:bottom="1.2dp" android:left="1.2dp" android:right="1.2dp" android:top="1.2dp">
+        <shape android:shape="rectangle">
+            <gradient android:type="linear" android:angle="270"
+                android:startColor="#F01E1236" android:endColor="#F0130B20" />
+            <corners android:radius="19dp" />
+        </shape>
+    </item>
+</layer-list>

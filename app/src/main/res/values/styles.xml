@@ -1,0 +1,135 @@
+<resources>
+    <style name="Theme.BottomSheet" parent="BaseTheme">
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="preferenceTheme">@style/PreferenceTheme</item>
+    </style>
+
+    <style name="Divider">
+        <item name="android:background">@color/light_grey</item>
+    </style>
+
+    <style name="Divider.Horizontal" parent="Divider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item> // You can change thickness here.
+        <item name="android:layout_marginBottom">10dp</item>
+    </style>
+
+    <style name="Divider.Vertical" parent="Divider">
+        <item name="android:layout_width">1dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="android:layout_marginEnd">5dp</item>
+        <item name="android:layout_marginStart">5dp</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.Avatar" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">5dp</item>
+    </style>
+
+    <style name="CircleImageView">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.Avatar2" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">7dp</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.RightCorner" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeBottomRight">10dp</item>
+        <item name="backgroundTint">#80000000</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.Chip.Rounded" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">12dp</item>
+        <item name="cornerSizeTopRight">12dp</item>
+        <item name="cornerSizeBottomLeft">12dp</item>
+        <item name="cornerSizeBottomRight">12dp</item>
+    </style>
+
+    <style name="Preference.SwitchPreferenceCompat.Material3" parent="@style/Preference.SwitchPreferenceCompat.Material">
+        <item name="widgetLayout">@layout/preferece_material_switch</item>
+    </style>
+
+    <style name="snackBarStyle" parent="@style/Widget.Material3.Snackbar">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.ExtraLarge</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="maxLines">2</item>
+        <item name="animationMode">slide</item>
+    </style>
+
+    <style name="FullScreenDialogTheme" parent="MaterialAlertDialog.Material3">
+        <item name="android:windowIsFloating">false</item>
+    </style>
+
+    <style name="PreferenceTheme" parent="PreferenceThemeOverlay">
+        <item name="singleLineTitle">false</item>
+    </style>
+
+    <!-- Elevated buttons with elevation 0: Material 1.10 drew them as plain colorSurface, which set them apart
+         from bottom sheets (surface + tint). Since 1.11 both use colorSurfaceContainerLow and blend together. -->
+    <style name="Widget.App.Button.ElevatedButton.Flat" parent="Widget.Material3Expressive.Button.ElevatedButton">
+        <item name="materialThemeOverlay">@style/ThemeOverlay.App.Button.ElevatedButton.Flat</item>
+    </style>
+
+    <style name="ThemeOverlay.App.Button.ElevatedButton.Flat" parent="ThemeOverlay.Material3Expressive.Button.Elevated">
+        <item name="colorContainer">?attr/colorSurface</item>
+        <item name="colorContainerUnchecked">?attr/colorSurface</item>
+    </style>
+
+    <!-- Expressive FABs call the filled colors Secondary/Tertiary; the app's FABs use the container colors,
+         so these keep the Material 3 Large.Secondary / Large.Tertiary / ExtendedFAB.Secondary look. -->
+    <style name="Widget.App.FloatingActionButton.Large.Secondary" parent="Widget.Material3Expressive.FloatingActionButton.Large">
+        <item name="materialThemeOverlay">@style/ThemeOverlay.Material3Expressive.FloatingActionButton.SecondaryContainer</item>
+    </style>
+
+    <style name="Widget.App.FloatingActionButton.Large.Tertiary" parent="Widget.Material3Expressive.FloatingActionButton.Large">
+        <item name="materialThemeOverlay">@style/ThemeOverlay.Material3Expressive.FloatingActionButton.TertiaryContainer</item>
+    </style>
+
+    <style name="Widget.App.ExtendedFloatingActionButton.Secondary" parent="Widget.Material3Expressive.ExtendedFloatingActionButton.Small">
+        <item name="materialThemeOverlay">@style/ThemeOverlay.Material3Expressive.FloatingActionButton.SecondaryContainer</item>
+    </style>
+
+    <!-- Split-button look (same spacing/corners as Widget.Material3.MaterialSplitButton) for two independent actions.
+         MaterialSplitButton itself turns its 2nd button into a checkable dropdown toggle, which these aren't. -->
+    <style name="Widget.App.SplitButtonGroup" parent="Widget.Material3Expressive.MaterialButtonGroup.Connected">
+        <item name="android:spacing">2dp</item>
+        <item name="innerCornerSize">@xml/m3_split_button_inner_corner_size_state_list</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.M3.Sys.Shape.Corner.Full</item>
+    </style>
+
+    <style name="MyZeroSizeTextAppearance">
+        <item name="android:textSize">0sp</item>
+    </style>
+
+
+    <!-- Neon glass bottom navigation: floating pill, gradient active indicator -->
+    <style name="Widget.Neon.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/neon_red</item>
+        <item name="android:height">40dp</item>
+        <item name="android:width">64dp</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.Full</item>
+    </style>
+
+    <style name="Widget.Neon.BottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@drawable/bg_neon_nav</item>
+        <item name="backgroundTint">@null</item>
+        <item name="elevation">0dp</item>
+        <item name="itemIconTint">@color/neon_nav_item</item>
+        <item name="itemTextColor">@color/neon_nav_item</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.Neon.ActiveIndicator</item>
+        <item name="android:minHeight">64dp</item>
+    </style>
+</resources>
